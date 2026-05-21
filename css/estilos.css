@@ -1,0 +1,85 @@
+body{
+    background: linear-gradient(to bottom, #f5f7fa, #e4e8ec);
+    font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+.navbar{
+    padding: 15px;
+}
+
+/* HERO */
+.hero{
+    background:
+    linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url('../img/banner.jpg');
+
+    background-size: cover;
+    background-position: center;
+
+    height: 90vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+}
+
+/* TARJETAS */
+.card{
+    border: none;
+    border-radius: 20px;
+    transition: 0.3s;
+    overflow: hidden;
+}
+
+.card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.15);
+}
+
+/* IMÁGENES */
+.card img{
+    height: 280px;
+    width: 100%;
+    object-fit: contain;
+    background: linear-gradient(to bottom, #ffffff, #f1f1f1);
+    padding: 20px;
+}
+
+/* TEXTO */
+.card-body{
+    text-align: center;
+}
+
+/* BOTONES */
+.btn-primary{
+    border-radius: 10px;
+    padding: 10px 20px;
+}
+
+/* TITULOS */
+h2{
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer{
+    margin-top: 80px;
+}
+
+/* SECCIÓN OSCURA */
+.seccion-img{
+    background:
+    linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url('../img/fondo2.jpg');
+
+    background-size: cover;
+    background-position: center;
+
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+}
